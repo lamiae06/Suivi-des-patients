@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Suivi des patients.vcxproj" Id="30a08dd6-f1a5-4f8f-a4bc-355ab41d97fa" />
+</Solution>
